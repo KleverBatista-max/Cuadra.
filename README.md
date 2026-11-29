@@ -18,6 +18,10 @@ All screenshots use fictional data. Guided setup starts on an Ubuntu server. You
 
 If you're interested in installing Cuadra, tell me what you'd like to try in [Issues](https://github.com/KleverBatista-max/cuadra-vitrina/issues). You can browse the showcase without signing in. You'll need a GitHub account to open a request. If we arrange access, I'll share the setup guide and read-only access privately.
 
+En **Más → Voz** puedes activar el aprendizaje, revisar el Registro y corregir el dictado con texto. El asistente consulta tus movimientos o saldos cuando necesita contexto y muestra los cambios antes de aplicarlos.
+
+Under **More → Voice**, you can turn on learning, review the voice log and correct a transcript in writing. The assistant checks transactions or balances when it needs context and shows proposed changes before applying them.
+
 ## Galería / Gallery
 
 | Pantalla / Screen | Escritorio / Desktop | Celular / Mobile |
@@ -29,6 +33,9 @@ If you're interested in installing Cuadra, tell me what you'd like to try in [Is
 | Revisión y confirmación / Review and confirmation | [Claro / Light](capturas/voz-confirmar-ancha-light.png) · [Oscuro / Dark](capturas/voz-confirmar-ancha-dark.png) | [Claro / Light](capturas/voz-confirmar-celular-light.png) · [Oscuro / Dark](capturas/voz-confirmar-celular-dark.png) |
 | Saldo y deshacer / Balance and undo | [Claro / Light](capturas/voz-aplicada-ancha-light.png) · [Oscuro / Dark](capturas/voz-aplicada-ancha-dark.png) | [Claro / Light](capturas/voz-aplicada-celular-light.png) · [Oscuro / Dark](capturas/voz-aplicada-celular-dark.png) |
 | Deshecho / Undone | [Claro / Light](capturas/voz-deshecho-ancha-light.png) · [Oscuro / Dark](capturas/voz-deshecho-ancha-dark.png) | [Claro / Light](capturas/voz-deshecho-celular-light.png) · [Oscuro / Dark](capturas/voz-deshecho-celular-dark.png) |
+| Modo aprendizaje / Learning mode | | [Oscuro / Dark](capturas/voz-aprendizaje-celular-dark.png) |
+| Corregir con texto / Correct a request | | [Oscuro / Dark](capturas/voz-corregir-celular-dark.png) |
+| Registro de voz / Voice log | | [Oscuro / Dark](capturas/voz-registro-celular-dark.png) |
 | Tarjetas / Cards | [Claro / Light](capturas/tarjetas-ancha-light.png) · [Oscuro / Dark](capturas/tarjetas-ancha-dark.png) | [Claro / Light](capturas/tarjetas-celular-light.png) · [Oscuro / Dark](capturas/tarjetas-celular-dark.png) |
 | Cuentas / Accounts | [Claro / Light](capturas/cuentas-ancha-light.png) · [Oscuro / Dark](capturas/cuentas-ancha-dark.png) | [Claro / Light](capturas/cuentas-celular-light.png) · [Oscuro / Dark](capturas/cuentas-celular-dark.png) |
 | Movimientos / Transactions | [Claro / Light](capturas/movimientos-ancha-light.png) · [Oscuro / Dark](capturas/movimientos-ancha-dark.png) | [Claro / Light](capturas/movimientos-celular-light.png) · [Oscuro / Dark](capturas/movimientos-celular-dark.png) |

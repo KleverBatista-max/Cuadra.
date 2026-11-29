@@ -18,9 +18,9 @@ All screenshots use fictional data. Guided setup starts on an Ubuntu server. You
 
 If you're interested in installing Cuadra, tell me what you'd like to try in [Issues](https://github.com/KleverBatista-max/cuadra-vitrina/issues). You can browse the showcase without signing in. You'll need a GitHub account to open a request. If we arrange access, I'll share the setup guide and read-only access privately.
 
-En **Más → Voz** puedes activar el aprendizaje, revisar el Registro y corregir el dictado con texto. El asistente consulta tus movimientos o saldos cuando necesita contexto y muestra los cambios antes de aplicarlos.
+El asistente viene apagado en instalaciones nuevas. En **Más → Voz → Asistente de voz** lo puedes encender o apagar sin perder el registro. Desde **Más → Voz** también puedes activar el aprendizaje, revisar el Registro y corregir el dictado con texto. El asistente consulta tus movimientos o saldos cuando necesita contexto y muestra los cambios antes de aplicarlos.
 
-Under **More → Voice**, you can turn on learning, review the voice log and correct a transcript in writing. The assistant checks transactions or balances when it needs context and shows proposed changes before applying them.
+Voice is off on new installations. Use **More → Voice → Voice assistant** to turn it on or off and keep your voice log. Under **More → Voice**, you can also turn on learning, review the voice log and correct a transcript in writing. The assistant checks transactions or balances when it needs context and shows proposed changes before applying them.
 
 ## Galería / Gallery
 
@@ -33,6 +33,7 @@ Under **More → Voice**, you can turn on learning, review the voice log and cor
 | Revisión y confirmación / Review and confirmation | [Claro / Light](capturas/voz-confirmar-ancha-light.png) · [Oscuro / Dark](capturas/voz-confirmar-ancha-dark.png) | [Claro / Light](capturas/voz-confirmar-celular-light.png) · [Oscuro / Dark](capturas/voz-confirmar-celular-dark.png) |
 | Saldo y deshacer / Balance and undo | [Claro / Light](capturas/voz-aplicada-ancha-light.png) · [Oscuro / Dark](capturas/voz-aplicada-ancha-dark.png) | [Claro / Light](capturas/voz-aplicada-celular-light.png) · [Oscuro / Dark](capturas/voz-aplicada-celular-dark.png) |
 | Deshecho / Undone | [Claro / Light](capturas/voz-deshecho-ancha-light.png) · [Oscuro / Dark](capturas/voz-deshecho-ancha-dark.png) | [Claro / Light](capturas/voz-deshecho-celular-light.png) · [Oscuro / Dark](capturas/voz-deshecho-celular-dark.png) |
+| Interruptor de voz / Voice assistant switch | | [Apagado / Off](capturas/voz-asistente-apagado-celular-dark.png) · [Encendido / On](capturas/voz-asistente-encendido-celular-dark.png) |
 | Modo aprendizaje / Learning mode | | [Oscuro / Dark](capturas/voz-aprendizaje-celular-dark.png) |
 | Corregir con texto / Correct a request | | [Oscuro / Dark](capturas/voz-corregir-celular-dark.png) |
 | Registro de voz / Voice log | | [Oscuro / Dark](capturas/voz-registro-celular-dark.png) |

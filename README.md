@@ -14,7 +14,7 @@ Cuadra brings together accounts, cards and transactions from four Panamanian ban
 
 | Pantalla / Screen | Escritorio / Desktop | Celular / Mobile |
 | --- | --- | --- |
-| Inicio, facturas y comandos de voz / Home, invoices and voice commands | [Claro](capturas/inicio-ancha-light.png) · [Oscuro](capturas/inicio-ancha-dark.png) | [Claro](capturas/inicio-celular-light.png) · [Oscuro](capturas/inicio-celular-dark.png) |
+| Inicio, facturas y QR / Home, invoices and QR | [Claro](capturas/inicio-ancha-light.png) · [Oscuro](capturas/inicio-ancha-dark.png) | [Claro](capturas/inicio-celular-light.png) · [Oscuro](capturas/inicio-celular-dark.png) |
 | Tarjetas / Cards | [Claro](capturas/tarjetas-ancha-light.png) · [Oscuro](capturas/tarjetas-ancha-dark.png) | [Claro](capturas/tarjetas-celular-light.png) · [Oscuro](capturas/tarjetas-celular-dark.png) |
 | Cuentas / Accounts | [Claro](capturas/cuentas-ancha-light.png) · [Oscuro](capturas/cuentas-ancha-dark.png) | [Claro](capturas/cuentas-celular-light.png) · [Oscuro](capturas/cuentas-celular-dark.png) |
 | Movimientos / Transactions | [Claro](capturas/movimientos-ancha-light.png) · [Oscuro](capturas/movimientos-ancha-dark.png) | [Claro](capturas/movimientos-celular-light.png) · [Oscuro](capturas/movimientos-celular-dark.png) |

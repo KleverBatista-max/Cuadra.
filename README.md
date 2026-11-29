@@ -1,6 +1,6 @@
 # Cuadra
 
-Cuadra reúne cuentas, tarjetas y movimientos de cuatro bancos de Panamá. Desde Inicio puedes subir una foto o un PDF de una factura, escanear su QR y revisar lo que dictaste antes de enviarlo. En **Por cobrar** puedes ver los importes pendientes. En **Más** puedes conectar bancos, configurar la voz y buscar actualizaciones.
+Cuadra reúne cuentas, tarjetas y movimientos de cuatro bancos de Panamá. Desde Inicio puedes subir una foto o un PDF de una factura, escanear su QR y abrir un chat nuevo con el micrófono verde. Puedes editar lo dictado, responder preguntas y revisar la tarjeta antes de confirmar. Al aplicar, ves el saldo y la opción de deshacer. En **Por cobrar** puedes ver los importes pendientes. En **Más** puedes conectar bancos, configurar la voz y buscar actualizaciones.
 
 ![Inicio de Cuadra en escritorio, con carga de facturas, QR y dictado](capturas/inicio-ancha-light.png)
 
@@ -12,7 +12,7 @@ Si te interesa instalar Cuadra, cuéntame qué quieres probar en [Issues](https:
 
 ## English
 
-Cuadra brings together accounts, cards and transactions from four Panamanian banks. From Home, you can upload an invoice photo or PDF, scan its QR code and review dictated text before sending it. Use **Receivables** to track outstanding amounts, and **More** to connect banks, set up voice and check for updates.
+Cuadra brings together accounts, cards and transactions from four Panamanian banks. From Home, you can upload an invoice photo or PDF, scan its QR code and open a fresh chat with the green microphone. Edit the transcript, answer follow-up questions and review the card before confirming. After applying changes, you can see the balance and undo them. Use **Receivables** to track outstanding amounts, and **More** to connect banks, set up voice and check for updates.
 
 All screenshots use fictional data. Guided setup starts on an Ubuntu server. You can then open Cuadra in your browser or add it to your phone's home screen.
 
@@ -23,6 +23,11 @@ If you're interested in installing Cuadra, tell me what you'd like to try in [Is
 | Pantalla / Screen | Escritorio / Desktop | Celular / Mobile |
 | --- | --- | --- |
 | Inicio, facturas, QR y dictado / Home, invoices, QR and dictation | [Claro / Light](capturas/inicio-ancha-light.png) · [Oscuro / Dark](capturas/inicio-ancha-dark.png) | [Claro / Light](capturas/inicio-celular-light.png) · [Oscuro / Dark](capturas/inicio-celular-dark.png) |
+| Chat nuevo / New chat | [Claro / Light](capturas/chat-voz-ancha-light.png) · [Oscuro / Dark](capturas/chat-voz-ancha-dark.png) | [Claro / Light](capturas/chat-voz-celular-light.png) · [Oscuro / Dark](capturas/chat-voz-celular-dark.png) |
+| Dictado en curso / Dictation in progress | [Claro / Light](capturas/voz-escuchando-ancha-light.png) · [Oscuro / Dark](capturas/voz-escuchando-ancha-dark.png) | [Claro / Light](capturas/voz-escuchando-celular-light.png) · [Oscuro / Dark](capturas/voz-escuchando-celular-dark.png) |
+| Pregunta de seguimiento / Follow-up question | [Claro / Light](capturas/voz-pregunta-ancha-light.png) · [Oscuro / Dark](capturas/voz-pregunta-ancha-dark.png) | [Claro / Light](capturas/voz-pregunta-celular-light.png) · [Oscuro / Dark](capturas/voz-pregunta-celular-dark.png) |
+| Revisión y confirmación / Review and confirmation | [Claro / Light](capturas/voz-confirmar-ancha-light.png) · [Oscuro / Dark](capturas/voz-confirmar-ancha-dark.png) | [Claro / Light](capturas/voz-confirmar-celular-light.png) · [Oscuro / Dark](capturas/voz-confirmar-celular-dark.png) |
+| Saldo y deshacer / Balance and undo | [Claro / Light](capturas/voz-aplicada-ancha-light.png) · [Oscuro / Dark](capturas/voz-aplicada-ancha-dark.png) | [Claro / Light](capturas/voz-aplicada-celular-light.png) · [Oscuro / Dark](capturas/voz-aplicada-celular-dark.png) |
 | Tarjetas / Cards | [Claro / Light](capturas/tarjetas-ancha-light.png) · [Oscuro / Dark](capturas/tarjetas-ancha-dark.png) | [Claro / Light](capturas/tarjetas-celular-light.png) · [Oscuro / Dark](capturas/tarjetas-celular-dark.png) |
 | Cuentas / Accounts | [Claro / Light](capturas/cuentas-ancha-light.png) · [Oscuro / Dark](capturas/cuentas-ancha-dark.png) | [Claro / Light](capturas/cuentas-celular-light.png) · [Oscuro / Dark](capturas/cuentas-celular-dark.png) |
 | Movimientos / Transactions | [Claro / Light](capturas/movimientos-ancha-light.png) · [Oscuro / Dark](capturas/movimientos-ancha-dark.png) | [Claro / Light](capturas/movimientos-celular-light.png) · [Oscuro / Dark](capturas/movimientos-celular-dark.png) |

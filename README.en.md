@@ -137,7 +137,7 @@ Tap **Listo** (Done) when you have reviewed an item.
 </td>
 </tr>
 <tr>
-<td width="190" valign="top"><img src="capturas/voz-confirmar-celular-dark.png" alt="Dictate in chat" width="190"></td>
+<td width="190" valign="top"><img src="capturas/voz-escuchando-celular-light.png" alt="Dictate in chat" width="190"></td>
 <td valign="top">
 
 ### Dictate in chat
@@ -400,7 +400,7 @@ Voice is off on new installations. The switch under **Más → Voz** (More → V
 
 ## Request access
 
-If you are interested in installing Cuadra, tell me what you would like to try in [Issues](https://github.com/KleverBatista-max/cuadra-vitrina/issues). You can browse the showcase without signing in. You need a GitHub account to open a request.
+If you are interested in installing Cuadra, tell me what you would like to try in [Issues](https://github.com/KleverBatista-max/Cuadra./issues). You can browse the showcase without signing in. You need a GitHub account to open a request.
 
 ## License
 

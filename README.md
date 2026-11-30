@@ -137,7 +137,7 @@ Pulsa **Listo** cuando ya lo revisaste.
 </td>
 </tr>
 <tr>
-<td width="190" valign="top"><img src="capturas/voz-confirmar-celular-dark.png" alt="Dictado en el chat" width="190"></td>
+<td width="190" valign="top"><img src="capturas/voz-escuchando-celular-light.png" alt="Dictado en el chat" width="190"></td>
 <td valign="top">
 
 ### Dictado en el chat
@@ -400,7 +400,7 @@ La voz viene apagada en instalaciones nuevas. El interruptor de **Más → Voz**
 
 ## Solicitar acceso
 
-Si te interesa instalar Cuadra, cuéntame qué quieres probar en [Issues](https://github.com/KleverBatista-max/cuadra-vitrina/issues). Puedes ver la vitrina sin sesión. Para abrir una solicitud necesitas una cuenta de GitHub.
+Si te interesa instalar Cuadra, cuéntame qué quieres probar en [Issues](https://github.com/KleverBatista-max/Cuadra./issues). Puedes ver la vitrina sin sesión. Para abrir una solicitud necesitas una cuenta de GitHub.
 
 ## Licencia
 

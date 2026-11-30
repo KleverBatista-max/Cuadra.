@@ -308,6 +308,8 @@ Bank connections are **read-only**. Cuadra lets you view your accounts and cards
 
 Under **Más → Conexiones bancarias** (More → Bank connections) you can see which banks are connected and choose **Reconfigurar** (Reconfigure) to update a connection. Bank status shows when each bank was last checked and whether anything needs attention.
 
+For the public demo, the connections go by **El Vecino**, **El León Rojo**, **Banco Global**, and **Banco Veneco**.
+
 <p align="center"><img src="capturas/conexiones-celular-light.png" alt="Bank connections on a phone" width="290"></p>
 
 <details>

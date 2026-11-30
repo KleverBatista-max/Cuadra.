@@ -25,8 +25,9 @@ There are five tabs along the bottom. The selected month and the alerts bell sit
 
 ### Home: where you stand today
 
-- **Net** tells you what you would have left after collecting what people owe you and paying your cards. Below it are your cash, receivables, card debt and spending this month.
-- Check your next payment, add an invoice or open the chat with the green microphone.
+**Net** shows what you would have left after collecting what you’re owed and paying your cards.
+
+Check your next payment, add an invoice or dictate in chat.
 
 
 </td>
@@ -37,8 +38,9 @@ There are five tabs along the bottom. The selected month and the alerts bell sit
 
 ### Cards
 
-- Swipe through your cards to see what you owe, what is available, and the statement and payment dates.
-- Tap a card to see its transactions and those from its supplementary cards.
+Swipe through your cards to see what you owe, what is available, and the statement and payment dates.
+
+Tap a card to see its transactions and those from its supplementary cards.
 
 
 </td>
@@ -49,8 +51,9 @@ There are five tabs along the bottom. The selected month and the alerts bell sit
 
 ### Accounts
 
-- Accounts are grouped by bank, with each balance and the total at the top.
-- It is the **Cash** figure on Home, broken down by account.
+Accounts are grouped by bank, with each balance and the total at the top.
+
+It is the **Cash** figure on Home, broken down by account.
 
 
 </td>
@@ -61,8 +64,9 @@ There are five tabs along the bottom. The selected month and the alerts bell sit
 
 ### Transactions
 
-- See the month by day. Search by merchant or person and filter by incoming or outgoing transactions, account or invoice status.
-- Tap a transaction to open it, or add one that is missing.
+See the month by day. Search by merchant or person and filter by incoming or outgoing transactions, account or invoice status.
+
+Tap a transaction to open it, or add one that is missing.
 
 
 </td>
@@ -73,8 +77,9 @@ There are five tabs along the bottom. The selected month and the alerts bell sit
 
 ### Edit a transaction
 
-- Correct the amount, merchant or date. Assign the expense to the person who made it and check whether its invoice is missing.
-- You can also split it, attach an invoice or scan its QR code here.
+Correct the amount, merchant or date. Assign the expense to the person who made it and check whether its invoice is missing.
+
+You can also split it, attach an invoice or scan its QR code here.
 
 
 </td>
@@ -85,8 +90,9 @@ There are five tabs along the bottom. The selected month and the alerts bell sit
 
 ### Scan an invoice QR code
 
-- Point the camera at the printed QR code. When the invoice is available, the purchase shows **Factura lista** (Invoice ready).
-- You can also attach a photo or PDF.
+Point the camera at the printed QR code. When the invoice is available, the purchase shows **Factura lista** (Invoice ready).
+
+You can also attach a photo or PDF.
 
 
 </td>
@@ -97,8 +103,9 @@ There are five tabs along the bottom. The selected month and the alerts bell sit
 
 ### Split a bill
 
-- Add the people you split the bill with. Cuadra divides the amount and lets you adjust each share.
-- Unpaid shares appear under **Receivables**.
+Add the people you split the bill with. Cuadra divides the amount and lets you adjust each share.
+
+Unpaid shares appear under **Receivables**.
 
 <p><img src="docs/flujo-dividir.png" alt="From the split to Receivables" width="420"></p>
 </td>
@@ -109,8 +116,9 @@ There are five tabs along the bottom. The selected month and the alerts bell sit
 
 ### Receivables
 
-- See what each person owes you, with the total at the top. This is where the split above shows up.
-- When someone pays in full or in part, you can see what is still outstanding.
+See what each person owes you, with the total at the top. This is where the split above shows up.
+
+When someone pays in full or in part, you can see what is still outstanding.
 
 
 </td>
@@ -121,8 +129,9 @@ There are five tabs along the bottom. The selected month and the alerts bell sit
 
 ### Alerts («To review»)
 
-- The bell collects things that need your attention, such as a purchase to confirm or a missing invoice.
-- Tap **Listo** (Done) when you have reviewed an item.
+The bell collects things that need your attention, such as a purchase to confirm or a missing invoice.
+
+Tap **Listo** (Done) when you have reviewed an item.
 
 
 </td>
@@ -133,8 +142,9 @@ There are five tabs along the bottom. The selected month and the alerts bell sit
 
 ### Dictate in chat
 
-- Type or dictate a question or a change, such as splitting a purchase. Review what Cuadra proposes before applying it.
-- After confirming, you can see the balance and undo the change.
+Type or dictate a question or a change, such as splitting a purchase. Review what Cuadra proposes before applying it.
+
+After confirming, you can see the balance and undo the change.
 
 
 </td>

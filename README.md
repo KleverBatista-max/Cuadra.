@@ -25,8 +25,9 @@ Abajo hay cinco pestañas. Arriba están el mes que estás viendo y la campana d
 
 ### Inicio: cómo estás hoy
 
-- El **Neto** te dice cuánto te queda si cobras lo que te deben y pagas tus tarjetas. Abajo tienes liquidez, por cobrar, deuda de tarjetas y gasto del mes.
-- Consulta el próximo pago, sube una factura o abre el chat con el micrófono verde.
+El **Neto** te dice cuánto te queda si cobras y pagas tus tarjetas.
+
+Revisa el próximo pago, sube una factura o dicta en el chat.
 
 
 </td>
@@ -37,8 +38,9 @@ Abajo hay cinco pestañas. Arriba están el mes que estás viendo y la campana d
 
 ### Tarjetas
 
-- Desliza el carrusel para ver lo adeudado, lo disponible, el corte y el pago de cada tarjeta.
-- Toca una tarjeta para ver sus movimientos y los de sus adicionales.
+Desliza el carrusel para ver lo adeudado, lo disponible, el corte y el pago de cada tarjeta.
+
+Toca una tarjeta para ver sus movimientos y los de sus adicionales.
 
 
 </td>
@@ -49,8 +51,9 @@ Abajo hay cinco pestañas. Arriba están el mes que estás viendo y la campana d
 
 ### Cuentas
 
-- Tus cuentas agrupadas por banco, con el saldo de cada una y el total arriba.
-- Es la **Liquidez** del Inicio, desglosada.
+Tus cuentas agrupadas por banco, con el saldo de cada una y el total arriba.
+
+Es la **Liquidez** del Inicio, desglosada.
 
 
 </td>
@@ -61,8 +64,9 @@ Abajo hay cinco pestañas. Arriba están el mes que estás viendo y la campana d
 
 ### Movimientos
 
-- Todo lo del mes, agrupado por día. Busca por comercio o persona y filtra por entradas, salidas, cuenta o estado de factura.
-- Toca un movimiento para abrirlo o agrega el que te falte.
+Todo lo del mes, agrupado por día. Busca por comercio o persona y filtra por entradas, salidas, cuenta o estado de factura.
+
+Toca un movimiento para abrirlo o agrega el que te falte.
 
 
 </td>
@@ -73,8 +77,9 @@ Abajo hay cinco pestañas. Arriba están el mes que estás viendo y la campana d
 
 ### Editar un movimiento
 
-- Corrige el monto, el comercio o la fecha. Puedes asignar el gasto a quien lo hizo y ver si le falta factura.
-- Desde aquí también lo puedes dividir, adjuntar una factura o escanear el QR.
+Corrige el monto, el comercio o la fecha. Puedes asignar el gasto a quien lo hizo y ver si le falta factura.
+
+Desde aquí también lo puedes dividir, adjuntar una factura o escanear el QR.
 
 
 </td>
@@ -85,8 +90,9 @@ Abajo hay cinco pestañas. Arriba están el mes que estás viendo y la campana d
 
 ### Escanear el QR de una factura
 
-- Apunta la cámara al QR impreso. Si la factura está disponible, la compra queda con **Factura lista**.
-- También puedes adjuntar una foto o un PDF.
+Apunta la cámara al QR impreso. Si la factura está disponible, la compra queda con **Factura lista**.
+
+También puedes adjuntar una foto o un PDF.
 
 
 </td>
@@ -97,8 +103,9 @@ Abajo hay cinco pestañas. Arriba están el mes que estás viendo y la campana d
 
 ### Dividir una cuenta
 
-- Agrega a las personas con quienes dividiste. Cuadra reparte el total y puedes ajustar la parte de cada quien.
-- Las partes pendientes quedan en **Por cobrar**.
+Agrega a las personas con quienes dividiste. Cuadra reparte el total y puedes ajustar la parte de cada quien.
+
+Las partes pendientes quedan en **Por cobrar**.
 
 <p><img src="docs/flujo-dividir.png" alt="Del reparto a Por cobrar" width="420"></p>
 </td>
@@ -109,8 +116,9 @@ Abajo hay cinco pestañas. Arriba están el mes que estás viendo y la campana d
 
 ### Por cobrar
 
-- Cada persona con lo que te debe y el total arriba. Aquí se ve el resultado de la división anterior.
-- Cuando alguien paga o abona, ves cuánto queda pendiente.
+Cada persona con lo que te debe y el total arriba. Aquí se ve el resultado de la división anterior.
+
+Cuando alguien paga o abona, ves cuánto queda pendiente.
 
 
 </td>
@@ -121,8 +129,9 @@ Abajo hay cinco pestañas. Arriba están el mes que estás viendo y la campana d
 
 ### Avisos («Por revisar»)
 
-- La campana junta lo que necesita tu atención, como una compra por confirmar o una factura que falta.
-- Pulsa **Listo** cuando ya lo revisaste.
+La campana junta lo que necesita tu atención, como una compra por confirmar o una factura que falta.
+
+Pulsa **Listo** cuando ya lo revisaste.
 
 
 </td>
@@ -133,8 +142,9 @@ Abajo hay cinco pestañas. Arriba están el mes que estás viendo y la campana d
 
 ### Dictado en el chat
 
-- Dicta o escribe una consulta o un cambio, como dividir una compra. Revisa lo que te propone Cuadra antes de aplicar.
-- Después de confirmar puedes ver el saldo y deshacer el cambio.
+Dicta o escribe una consulta o un cambio, como dividir una compra. Revisa lo que te propone Cuadra antes de aplicar.
+
+Después de confirmar puedes ver el saldo y deshacer el cambio.
 
 
 </td>

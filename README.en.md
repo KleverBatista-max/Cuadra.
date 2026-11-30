@@ -10,7 +10,7 @@
 
 <p align="center"><img src="docs/cuadra-movil.png" alt="Cuadra on your phone: Home, Cards, Accounts, Transactions and Receivables"></p>
 
-<p align="center"><sub>Screenshots use fictional demo data.</sub></p>
+<p align="center"><sub>Screenshots use fictional data and bank names.</sub></p>
 
 ---
 
@@ -308,7 +308,7 @@ Bank connections are **read-only**. Cuadra lets you view your accounts and cards
 
 Under **Más → Conexiones bancarias** (More → Bank connections) you can see which banks are connected and choose **Reconfigurar** (Reconfigure) to update a connection. Bank status shows when each bank was last checked and whether anything needs attention.
 
-For the public demo, the connections go by **El Vecino**, **El León Rojo**, **Banco Global**, and **Banco Veneco**.
+For the public demo, the connections go by **Banco El Vecino**, **Banco León Rojo**, **Banco Global**, and **Banco Beneco**.
 
 <p align="center"><img src="capturas/conexiones-celular-light.png" alt="Bank connections on a phone" width="290"></p>
 
@@ -331,21 +331,21 @@ For the public demo, the connections go by **El Vecino**, **El León Rojo**, **B
 <p><img src="capturas/conexiones-ancha-light.png" alt="Connections · Desktop · light" width="350">
 <img src="capturas/conexiones-ancha-dark.png" alt="Connections · Desktop · dark" width="350"></p>
 
-**Banco General form**
+**Banco El Vecino form**
 
-<p><img src="capturas/formulario-banco-general-celular-light.png" alt="Banco General form · Mobile · light" width="164">
-<img src="capturas/formulario-banco-general-celular-dark.png" alt="Banco General form · Mobile · dark" width="164"></p>
+<p><img src="capturas/formulario-banco-el-vecino-celular-light.png" alt="Banco El Vecino form · Mobile · light" width="164">
+<img src="capturas/formulario-banco-el-vecino-celular-dark.png" alt="Banco El Vecino form · Mobile · dark" width="164"></p>
 
-<p><img src="capturas/formulario-banco-general-ancha-light.png" alt="Banco General form · Desktop · light" width="350">
-<img src="capturas/formulario-banco-general-ancha-dark.png" alt="Banco General form · Desktop · dark" width="350"></p>
+<p><img src="capturas/formulario-banco-el-vecino-ancha-light.png" alt="Banco El Vecino form · Desktop · light" width="350">
+<img src="capturas/formulario-banco-el-vecino-ancha-dark.png" alt="Banco El Vecino form · Desktop · dark" width="350"></p>
 
-**BAC form**
+**Banco León Rojo form**
 
-<p><img src="capturas/formulario-bac-celular-light.png" alt="BAC form · Mobile · light" width="164">
-<img src="capturas/formulario-bac-celular-dark.png" alt="BAC form · Mobile · dark" width="164"></p>
+<p><img src="capturas/formulario-banco-leon-rojo-celular-light.png" alt="Banco León Rojo form · Mobile · light" width="164">
+<img src="capturas/formulario-banco-leon-rojo-celular-dark.png" alt="Banco León Rojo form · Mobile · dark" width="164"></p>
 
-<p><img src="capturas/formulario-bac-ancha-light.png" alt="BAC form · Desktop · light" width="350">
-<img src="capturas/formulario-bac-ancha-dark.png" alt="BAC form · Desktop · dark" width="350"></p>
+<p><img src="capturas/formulario-banco-leon-rojo-ancha-light.png" alt="Banco León Rojo form · Desktop · light" width="350">
+<img src="capturas/formulario-banco-leon-rojo-ancha-dark.png" alt="Banco León Rojo form · Desktop · dark" width="350"></p>
 
 **Bank status**
 

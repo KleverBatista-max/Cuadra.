@@ -10,7 +10,7 @@
 
 <p align="center"><img src="docs/cuadra-movil.png" alt="Cuadra en el celular: Inicio, Tarjetas, Cuentas, Movimientos y Por cobrar"></p>
 
-<p align="center"><sub>Capturas con datos de demostración inventados.</sub></p>
+<p align="center"><sub>Las capturas muestran datos y nombres de bancos ficticios.</sub></p>
 
 ---
 
@@ -308,7 +308,7 @@ Las conexiones bancarias son de **solo lectura**. Desde Cuadra consultas tus cue
 
 En **Más → Conexiones bancarias** puedes ver cuáles están **Conectados** y usar **Reconfigurar** si necesitas cambiar una conexión. En **Estado de lecturas** ves cuándo se consultó cada banco y si hay algo por revisar.
 
-En la demo pública, a las conexiones les puse apodos: **El Vecino**, **El León Rojo**, **Banco Global** y **Banco Veneco**.
+En la demo pública, a las conexiones les puse apodos: **Banco El Vecino**, **Banco León Rojo**, **Banco Global** y **Banco Beneco**.
 
 <p align="center"><img src="capturas/conexiones-celular-light.png" alt="Conexiones bancarias en el teléfono" width="290"></p>
 
@@ -331,21 +331,21 @@ En la demo pública, a las conexiones les puse apodos: **El Vecino**, **El León
 <p><img src="capturas/conexiones-ancha-light.png" alt="Conexiones · ancha · claro" width="350">
 <img src="capturas/conexiones-ancha-dark.png" alt="Conexiones · ancha · oscuro" width="350"></p>
 
-**Formulario de Banco General**
+**Formulario de Banco El Vecino**
 
-<p><img src="capturas/formulario-banco-general-celular-light.png" alt="Formulario de Banco General · celular · claro" width="164">
-<img src="capturas/formulario-banco-general-celular-dark.png" alt="Formulario de Banco General · celular · oscuro" width="164"></p>
+<p><img src="capturas/formulario-banco-el-vecino-celular-light.png" alt="Formulario de Banco El Vecino · celular · claro" width="164">
+<img src="capturas/formulario-banco-el-vecino-celular-dark.png" alt="Formulario de Banco El Vecino · celular · oscuro" width="164"></p>
 
-<p><img src="capturas/formulario-banco-general-ancha-light.png" alt="Formulario de Banco General · ancha · claro" width="350">
-<img src="capturas/formulario-banco-general-ancha-dark.png" alt="Formulario de Banco General · ancha · oscuro" width="350"></p>
+<p><img src="capturas/formulario-banco-el-vecino-ancha-light.png" alt="Formulario de Banco El Vecino · ancha · claro" width="350">
+<img src="capturas/formulario-banco-el-vecino-ancha-dark.png" alt="Formulario de Banco El Vecino · ancha · oscuro" width="350"></p>
 
-**Formulario de BAC**
+**Formulario de Banco León Rojo**
 
-<p><img src="capturas/formulario-bac-celular-light.png" alt="Formulario de BAC · celular · claro" width="164">
-<img src="capturas/formulario-bac-celular-dark.png" alt="Formulario de BAC · celular · oscuro" width="164"></p>
+<p><img src="capturas/formulario-banco-leon-rojo-celular-light.png" alt="Formulario de Banco León Rojo · celular · claro" width="164">
+<img src="capturas/formulario-banco-leon-rojo-celular-dark.png" alt="Formulario de Banco León Rojo · celular · oscuro" width="164"></p>
 
-<p><img src="capturas/formulario-bac-ancha-light.png" alt="Formulario de BAC · ancha · claro" width="350">
-<img src="capturas/formulario-bac-ancha-dark.png" alt="Formulario de BAC · ancha · oscuro" width="350"></p>
+<p><img src="capturas/formulario-banco-leon-rojo-ancha-light.png" alt="Formulario de Banco León Rojo · ancha · claro" width="350">
+<img src="capturas/formulario-banco-leon-rojo-ancha-dark.png" alt="Formulario de Banco León Rojo · ancha · oscuro" width="350"></p>
 
 **Estado de lecturas**
 

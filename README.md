@@ -308,6 +308,8 @@ Las conexiones bancarias son de **solo lectura**. Desde Cuadra consultas tus cue
 
 En **Más → Conexiones bancarias** puedes ver cuáles están **Conectados** y usar **Reconfigurar** si necesitas cambiar una conexión. En **Estado de lecturas** ves cuándo se consultó cada banco y si hay algo por revisar.
 
+En la demo pública, a las conexiones les puse apodos: **El Vecino**, **El León Rojo**, **Banco Global** y **Banco Veneco**.
+
 <p align="center"><img src="capturas/conexiones-celular-light.png" alt="Conexiones bancarias en el teléfono" width="290"></p>
 
 <details>

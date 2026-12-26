@@ -4,7 +4,7 @@
 
 <p align="center">Español · <a href="README.en.md">English</a></p>
 
-<p align="center"><img src="docs/social-preview.png" alt="Cuadra — Todos tus bancos en una sola app"></p>
+<p align="center"><img src="docs/social-preview.png" alt="Cuadra · Todos tus bancos en una sola app"></p>
 
 **Todos tus bancos en una sola app.** Cuadra junta tus bancos de Panamá en una sola pantalla. Ves los saldos, las tarjetas, los movimientos y las facturas, junto con lo que otras personas te deben.
 
@@ -16,7 +16,7 @@
 
 ## Recorrido por las pantallas
 
-Abajo hay cinco pestañas. Arriba están el mes que estás viendo y la campana de avisos.
+Abajo tengo cinco pestañas y arriba veo el mes y los avisos. Ahora paso de una pantalla a otra con más fluidez.
 
 <table>
 <tr>
@@ -33,6 +33,39 @@ Revisa el próximo pago, sube una factura o dicta en el chat.
 </td>
 </tr>
 <tr>
+<td width="190" valign="top"><img src="capturas/en-que-gaste.png" alt="En qué gasté" width="190"></td>
+<td valign="top">
+
+### En qué gasté
+
+Toco Gasto del mes en Inicio y se abre una dona animada.
+
+Los íconos y las barras de colores me ayudan a comparar categorías.
+</td>
+</tr>
+<tr>
+<td width="190" valign="top"><img src="capturas/gasto-supermercado.png" alt="Supermercado" width="190"></td>
+<td valign="top">
+
+### Supermercado
+
+Toco la franja verde y veo que gasté $208.35 en el supermercado, el 35.4% del total.
+
+Cuadra reconoce los comercios y recuerda mis correcciones para las próximas compras.
+</td>
+</tr>
+<tr>
+<td width="190" valign="top"><img src="capturas/gasto-oscuro.png" alt="Gasto por categoría en modo oscuro" width="190"></td>
+<td valign="top">
+
+### Mi gasto personal
+
+Cuadra resta lo que anoto en Por cobrar y separa Negocio, Transferencias y Pagado por otros.
+
+Cada persona con tarjeta adicional ve su propia dona.
+</td>
+</tr>
+<tr>
 <td width="190" valign="top"><img src="docs/pantalla-02-tarjetas.png" alt="Tarjetas" width="190"></td>
 <td valign="top">
 
@@ -41,6 +74,17 @@ Revisa el próximo pago, sube una factura o dicta en el chat.
 Desliza el carrusel para ver lo adeudado, lo disponible, el corte y el pago de cada tarjeta.
 
 Toca una tarjeta para ver sus movimientos y los de sus adicionales.
+
+
+</td>
+</tr>
+<tr>
+<td width="190" valign="top"><img src="capturas/detalle-tarjeta.png" alt="Cambio de tarjeta" width="190"></td>
+<td valign="top">
+
+### Cambio de tarjeta
+
+Deslizo el dedo o toco una flecha para cambiar de tarjeta sin salir del detalle. Los puntos me indican cuál estoy viendo.
 
 
 </td>

@@ -4,7 +4,7 @@
 
 <p align="center"><a href="README.md">Español</a> · English</p>
 
-<p align="center"><img src="docs/social-preview.png" alt="Cuadra — All your banks in one app"></p>
+<p align="center"><img src="docs/social-preview.png" alt="Cuadra · All your banks in one app"></p>
 
 **All your banks in one app.** Cuadra brings your Panamanian banks together on one screen. See balances, cards, transactions and invoices, alongside what other people owe you.
 
@@ -16,7 +16,7 @@
 
 ## A tour of the screens
 
-There are five tabs along the bottom. The selected month and the alerts bell sit at the top.
+I see five tabs at the bottom and the month and alerts at the top. Moving between screens feels smoother now.
 
 <table>
 <tr>
@@ -33,6 +33,39 @@ Check your next payment, add an invoice or dictate in chat.
 </td>
 </tr>
 <tr>
+<td width="190" valign="top"><img src="capturas/en-que-gaste.png" alt="Where my money went" width="190"></td>
+<td valign="top">
+
+### Where my money went
+
+I tap Monthly spending on Home to see an animated donut chart.
+
+I compare categories using the icons and colored bars.
+</td>
+</tr>
+<tr>
+<td width="190" valign="top"><img src="capturas/gasto-supermercado.png" alt="Groceries" width="190"></td>
+<td valign="top">
+
+### Groceries
+
+I tap the green slice to see that I spent $208.35 on groceries, or 35.4% of the total.
+
+Cuadra recognizes stores and remembers my corrections for future purchases.
+</td>
+</tr>
+<tr>
+<td width="190" valign="top"><img src="capturas/gasto-oscuro.png" alt="Spending by category in dark mode" width="190"></td>
+<td valign="top">
+
+### My share
+
+Cuadra deducts what others owe me in Receivables and keeps Business, Transfers and Paid by others separate.
+
+Each additional cardholder gets their own chart.
+</td>
+</tr>
+<tr>
 <td width="190" valign="top"><img src="docs/pantalla-02-tarjetas.png" alt="Cards" width="190"></td>
 <td valign="top">
 
@@ -41,6 +74,17 @@ Check your next payment, add an invoice or dictate in chat.
 Swipe through your cards to see what you owe, what is available, and the statement and payment dates.
 
 Tap a card to see its transactions and those from its supplementary cards.
+
+
+</td>
+</tr>
+<tr>
+<td width="190" valign="top"><img src="capturas/detalle-tarjeta.png" alt="Switching cards" width="190"></td>
+<td valign="top">
+
+### Switching cards
+
+I swipe or tap an arrow to switch cards without leaving the details screen. The dots show which card I have open.
 
 
 </td>
